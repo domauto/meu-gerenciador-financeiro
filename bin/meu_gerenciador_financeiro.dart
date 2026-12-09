@@ -1,5 +1,6 @@
 import 'dart:io';
 import 'package:meu_gerenciador_financeiro/gerenciador_financeiro.dart';
+import 'package:meu_gerenciador_financeiro/movimentacao.dart';
 
 Future<void> main() async {
   final gerenciador = GerenciadorFinanceiro();
