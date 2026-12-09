@@ -68,5 +68,3 @@ O integrante é responsável por estudar, compreender e apresentar o funcionamen
 6. Remova uma movimentação e confira novamente o resumo.
 7. Teste valor inválido, descrição vazia, categoria vazia e ID inexistente.
 
-## Apresentação em vídeo
-O vídeo deve identificar o integrante, apresentar brevemente o projeto e demonstrar o funcionamento no terminal. Depois de gravar, disponibilize o vídeo por um link acessível e inclua-o na entrega.
