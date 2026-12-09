@@ -1,7 +1,7 @@
 # Meu Gerenciador Financeiro
 
 **Integrante:** Anderson Kaliu Sena Cabral  
-**Trilha:** [informe o nome da trilha]  
+**Trilha:** Desenvolvimento Mobile  
 **Linguagem:** Dart
 
 ## Descrição
