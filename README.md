@@ -51,7 +51,13 @@ O valor informado deve ser numérico, positivo e finito. O saldo pode ficar nega
 Classes, construtores, enum, List, Map, funções, condicionais, repetição, Future, async, await, Future.delayed, validação e try/catch.
 
 ## Utilização de inteligência artificial
-A inteligência artificial foi utilizada como apoio para organizar a estrutura inicial, sugerir a divisão das classes e revisar os requisitos. O integrante deve estudar o código, compreender seu funcionamento, adaptar o que julgar necessário e executar os testes no próprio computador.
+### Utilização de inteligência artificial
+
+A inteligência artificial foi utilizada como ferramenta de apoio, na sugestão da divisão das classes e na identificação de erros.
+
+O desenvolvimento envolveu a participação ativa do integrante, que realizou a configuração do ambiente Dart, organizou os arquivos do projeto, executou o programa no computador, resolução dos erros e realizou testes práticos das funcionalidades.
+
+O integrante é responsável por estudar, compreender e apresentar o funcionamento do código, buscando desenvolver seus conhecimentos em programação Dart e lógica de programação.
 
 ## Testes sugeridos
 1. Cadastre receita de R$ 2.000,00 na categoria Salário.
